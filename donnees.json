@@ -1,0 +1,15 @@
+{
+  "livres": [
+    {
+      "id": 1,
+      "titre": "Mon livre",
+      "auteur": "Marc",
+      "categorie": "A"
+    }
+  ],
+  "abonnes": [],
+  "emprunts": [],
+  "categories": [
+    "A"
+  ]
+}
